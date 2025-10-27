@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduLearn | Course</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>EduLearn</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <section class="course-detail">
+    <h2>HTML Fundamentals</h2>
+    <iframe width="560" height="315" 
+      src="https://www.youtube.com/embed/UB1O30fR-EE" 
+      title="HTML Tutorial" allowfullscreen></iframe>
+
+    <div class="progress-section">
+      <h4>Your Progress</h4>
+      <div class="progress-bar">
+        <div id="progress" style="width:30%;"></div>
+      </div>
+      <button onclick="increaseProgress()">Complete Lesson</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 EduLearn</p>
+  </footer>
+</body>
+</html>
